@@ -1,0 +1,5 @@
+com\cineforo\favorito\controller\FavoritoController.class
+com\cineforo\favorito\service\FavoritoService.class
+com\cineforo\favorito\repository\FavoritoRepository.class
+com\cineforo\favorito\FavoritoServiceApplication.class
+com\cineforo\favorito\model\Favorito.class
